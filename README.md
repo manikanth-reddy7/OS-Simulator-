@@ -50,3 +50,5 @@ A simple terminal-based simulation runner is included in the project:
    ```bash
    ./console_test.exe
    ```
+##OUTPUT
+<img width="754" height="647" alt="Screenshot 2026-05-25 120241" src="https://github.com/user-attachments/assets/24a6429d-296c-4b7d-874a-8215557dce8c" />
